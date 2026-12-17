@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.parquet
+data/
+.DS_Store
