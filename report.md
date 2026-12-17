@@ -7,7 +7,7 @@ Gavin Harris, with Andrew Swenson, Derek McQuade and Otho Johnson (Battle of the
 
 ## 1. Summary
 
-We take the "smooth winners" signal that won Battle of the Quants 2026 and test it inside the Silver Fund's optimizer. It buys stocks whose last 6 months went up along a steady path, not in a few jumps.
+We take the "smooth winners" signal from the Battle of the Quants 2026 research and test it inside the Silver Fund's optimizer. It buys stocks whose last 6 months went up along a steady path, not in a few jumps.
 
 - **Train (2000–2019):** after removing what the fund's current signals already explain, the signal adds a small, significant edge.
   - Long-only: IR 0.60 (t = 2.63), FF5+Mom alpha 2.9%/yr (t = 2.38).
